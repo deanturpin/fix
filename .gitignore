@@ -1,0 +1,8 @@
+tmp/
+downloads/
+*.pdf
+*.txt
+*.pcap
+*.zip
+*.tar.gz
+*.dmg
